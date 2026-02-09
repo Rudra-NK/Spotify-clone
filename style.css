@@ -24,6 +24,7 @@ body {
     flex: 1;
     border-radius: 1rem;
     overflow: auto;
+    padding: 0 1rem;
 }
 
 .music-player {
@@ -53,7 +54,7 @@ a {
     line-height: 2.5rem;
     opacity: 0.7;
     transition: 0.2s;
-    padding: 0.5rem 0.75rem; 
+    padding: 0.5rem 0.75rem;
 }
 
 .nav-opt:hover {
@@ -140,10 +141,11 @@ a {
     background-color: #151515;
     display: flex;
     align-items: center;
-    padding: 1rem 0;
+    padding: 0.8rem 0;
     justify-content: space-between;
     position: sticky;
     top: 0;
+    z-index: 1;
 }
 
 .navigate {
@@ -183,3 +185,135 @@ a {
     box-shadow: 0 0 15px #4f4e4e;
 }
 
+.card {
+    background-color: #202020;
+    width: 9.5rem;
+    padding: 0.8rem;
+    border-radius: 0.5rem;
+    margin-right: 1rem;
+    margin-bottom: 1rem;
+    transition: 0.1s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+
+    .card-img {
+        transform: scale(1.05);
+    }
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card-img {
+    width: 100%;
+    border-radius: 0.5rem;
+}
+
+.card-title {
+    font-weight: 700;
+}
+
+.card-info {
+    opacity: 0.7;
+}
+
+.footer {
+    height: 12rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.line {
+    height: 60%;
+    width: 80%;
+    border-top: 2px solid #fff;
+    opacity: 0.4;
+}
+
+.music-player {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.album {
+    width: 25%;
+    background-color: #000;
+}
+
+.player {
+    width: 45%;
+}
+
+.controls {
+    width: 30%;
+    background-color: cyan;
+}
+
+.player-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.player-control-icon {
+    height: 1rem;
+    margin: 0.5rem 1rem;
+    opacity: 0.7;
+    transition: 0.1s;
+}
+
+.player-control-icon:hover {
+    opacity: 1;
+    transform: scale(1.01);
+}
+
+.play {
+    height: 2rem;
+    transition: 0.1s;
+    opacity: 0.95;
+}
+
+.play:hover {
+    transform: scale(1.2);
+    opacity: 1;
+}
+
+.progress {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.progress-bar {
+    width: 70%;
+    margin: 0 0.5rem;
+    appearance: none;
+    cursor: pointer;
+    background-color: transparent;
+}
+
+.progress-bar::-webkit-slider-runnable-track {
+    background-color: #ddd;
+    border-radius: 6rem;
+    height: 0.2rem;
+}
+
+.progress-bar::-webkit-slider-thumb {
+    appearance: none;
+    height: 1rem;
+    width: 1rem;
+    background-color: darkcyan;
+    border-radius: 50%;
+    margin-top: -0.42rem;
+}
+
+.min-time,
+.max-time {
+    color: antiquewhite;
+}
