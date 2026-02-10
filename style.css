@@ -102,6 +102,7 @@ a {
 
 .icons i:hover {
     opacity: 1;
+    transform: scale(1.06);
 }
 
 .box {
