@@ -252,7 +252,7 @@ a {
 
 .controls {
     width: 30%;
-    background-color: cyan;
+    background-color: #000;
 }
 
 .player-controls {
@@ -291,7 +291,7 @@ a {
 }
 
 .progress-bar {
-    width: 70%;
+    width: 60%;
     margin: 0 0.5rem;
     appearance: none;
     cursor: pointer;
@@ -334,7 +334,11 @@ a {
 .save {
     width: 2rem;
     height: 2rem;
-    margin-top: 1.25rem;   
+    margin-top: 1.25rem;
+}
+
+.save:hover {
+    transform: scale(1.05);
 }
 
 .heart {
@@ -342,6 +346,12 @@ a {
     height: 2rem;
     margin-top: 1.25rem;
     margin-right: 0.8rem;
+    opacity: 0.8;
+}
+
+.heart:hover {
+    transform: scale(1.07);
+    opacity: 1;
 }
 
 .album-text {
@@ -357,4 +367,53 @@ a {
     font-weight: 500;
     opacity: 0.6;
     margin-top: -0.8rem;
+}
+
+.controls {
+    display: flex;
+    height: 100%;
+    padding: 0 1rem 0 0rem;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.controls img {
+    width: 1.2rem;
+    padding: 0.5rem;
+}
+
+.controls img:hover {
+    transform: scale(1.2);
+}
+
+.one {
+    font-size: 1.1rem;
+    width: 2rem;
+    opacity: 0.8;
+}
+
+.one:hover {
+    transform: scale(1.1);
+}
+
+.two {
+    opacity: 1;
+}
+
+.six {
+    width: 40%;
+    appearance: none;
+    cursor: pointer;
+    background-color: transparent;
+}
+
+.six::-webkit-slider-runnable-track {
+    height: 0.2rem;
+    background-color: #ddd;
+    border-radius: 70rem;
+    opacity: 0.8;
+}
+
+.six::-webkit-slider-thumb {
+    appearance: none;
 }
