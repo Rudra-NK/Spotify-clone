@@ -317,3 +317,44 @@ a {
 .max-time {
     color: antiquewhite;
 }
+
+.album {
+    display: flex;
+    height: 100%;
+    padding: 0 0.5rem;
+}
+
+.album-img {
+    width: 4rem;
+    height: 4rem;
+    margin-top: 4px;
+    border-radius: 0.4rem;
+}
+
+.save {
+    width: 2rem;
+    height: 2rem;
+    margin-top: 1.25rem;   
+}
+
+.heart {
+    width: 2rem;
+    height: 2rem;
+    margin-top: 1.25rem;
+    margin-right: 0.8rem;
+}
+
+.album-text {
+    width: 10rem;
+    padding: 0 0 0 1rem;
+}
+
+.album-title {
+    font-weight: 700;
+}
+
+.album-desc {
+    font-weight: 500;
+    opacity: 0.6;
+    margin-top: -0.8rem;
+}
